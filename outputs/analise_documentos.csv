@@ -1,0 +1,45 @@
+﻿documento,caminho_arquivo,total_paginas_documento,pagina,palavras_pagina,caracteres_pagina,palavras_validas_pagina,tabelas_na_pagina,palavras_mais_frequentes_documento,palavras_chave_documento,texto_extraido
+relatorio_economico_demo.pdf,data/pdfs/relatorio_economico_demo.pdf,1,1,107,765,65,1,"indicadores:3, demonstrativo:2, análise:2, resultados:2, receita:2, investimento:2, tabela:2, mil:2, relatório:1, econômico:1","indicadores, demonstrativo, análise, resultados, receita","Relatório Econômico Demonstrativo
+Este documento demonstrativo apresenta indicadores econômicos utilizados em exercícios de análise
+documental. O objetivo é testar a extração de texto, a contagem de palavras e a identificação de tabelas
+em arquivos PDF.
+A análise de dados permite organizar informações, comparar resultados e apoiar decisões. Indicadores
+como receita, investimento e emprego ajudam a compreender o desempenho de uma atividade
+econômica.
+Os valores apresentados nesta tabela são fictícios e foram criados exclusivamente para validar o
+funcionamento do programa. Não representam estatísticas oficiais nem resultados de uma instituição.
+Tabela de indicadores
+Indicador
+2023
+2024
+Receita (R$ mil)
+1250
+1480
+Investimento (R$ mil)
+320
+410
+Empregos
+85
+97"
+relatorio_gestao_demo.pdf,data/pdfs/relatorio_gestao_demo.pdf,1,1,110,733,63,1,"gestão:3, relatório:2, dados:2, indicadores:2, resultados:2, documento:2, demonstrativo:1, reúne:1, informações:1, planejamento:1","gestão, relatório, dados, indicadores, resultados","Relatório de Gestão Demonstrativo
+O relatório de gestão reúne informações sobre planejamento, execução e monitoramento de atividades. A
+gestão orientada por dados utiliza indicadores para acompanhar metas, identificar desvios e propor
+melhorias.
+A qualidade da informação depende da clareza dos registros, da consistência das fontes e da análise
+crítica dos resultados. A automação da leitura de documentos pode reduzir tarefas manuais e facilitar a
+consolidação de dados.
+Este segundo documento também é um exemplo didático, criado para demonstrar o processamento de
+mais de um PDF e a geração de resultados separados por documento e página.
+Tabela de indicadores
+Área
+Meta
+Realizado
+Financeiro
+100
+92
+Operações
+80
+88
+Pessoas
+90
+94"
